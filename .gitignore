@@ -1,0 +1,17 @@
+
+# OS & Editors
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend (Node / Vite / pnpm)
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
